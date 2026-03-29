@@ -1,0 +1,35 @@
+name: my_ppl_gym
+description: Personal Push Pull Legs Gym Tracker
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+  google_sign_in: ^6.2.1
+
+  # State & Navigation
+  get: ^4.6.6
+
+  # Utils
+  uuid: ^4.5.0
+  intl: ^0.19.0
+  shared_preferences: ^2.3.0   # للحفظ المحلي المؤقت
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

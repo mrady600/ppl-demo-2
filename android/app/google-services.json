@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "59889059544",
+    "project_id": "my-ppl-gym",
+    "storage_bucket": "my-ppl-gym.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59889059544:android:e3b5c92b2a94ccb6b679ad",
+        "android_client_info": {
+          "package_name": "com.example.my_ppl_gym"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "59889059544-ju419fbm8rlt3t9r134nlgb0cvb4cnhu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.my_ppl_gym",
+            "certificate_hash": "ec085e127528880eb504fd40aafc182d2e6b44c4"
+          }
+        },
+        {
+          "client_id": "59889059544-nvfkgc9rftvgti0i3mj1squqm0s61mjo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXTx8_1snbh1W5bMDYVnj-CcgeZmPUQdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "59889059544-nvfkgc9rftvgti0i3mj1squqm0s61mjo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
